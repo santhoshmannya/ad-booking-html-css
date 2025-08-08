@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+body.index {
+    background-image: url('background.png');
+}
+
+body.booking {
+    background-image: url('background.png');
+}
+
+body.payment {
+    background-color: #f0f0f0;
+}
+
+.centered-content {
+    text-align: center;
+    padding-top: 15%;
+}
+
+form {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    max-width: 400px;
+    margin: auto;
+    margin-top: 5%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #888;
+}
+
+input, select, button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.start-btn {
+    background-color: #00c4cc;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.ad-image {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    width: 150px;
+    opacity: 0.9;
+}
+
+.qr-image {
+    width: 300px;
+    display: block;
+    margin: 30px auto;
+}
+
+.payment-container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+}

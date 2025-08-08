@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Your Ad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="booking">
+    <form action="payment.html" method="GET" onsubmit="return calculateTotal();">
+        <h1>Book Your Ad</h1>
+
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="mobile" placeholder="Mobile Number" required>
+        <input type="file" name="adImage" accept="image/*" required>
+        <input type="number" name="bottles" id="bottles" placeholder="Number of Bottles (min 500)" min="500" required>
+
+        <label>Select Locations (Each = 500 bottles):</label>
+        <select name="locations" multiple required>
+            <option>Chennai - Marina Beach</option>
+            <option>Chennai - T Nagar</option>
+            <option>Bangalore - MG Road</option>
+            <option>Bangalore - Koramangala</option>
+            <option>Hyderabad - HiTech City</option>
+            <option>Mumbai - CST</option>
+            <option>Mumbai - Juhu Beach</option>
+        </select>
+
+        <input type="hidden" name="total" id="total">
+
+        <button type="submit" class="start-btn">Proceed to Payment</button>
+    </form>
+
+    <script>
+        function calculateTotal() {
+            const bottles = document.getElementById('bottles').value;
+            if (bottles < 500) {
+                alert("Minimum 500 bottles required.");
+                return false;
+            }
+            const total = bottles * 3;
+            document.getElementById('total').value = total;
+            return true;
+        }
+    </script>
+</body>
+</html>

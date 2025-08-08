@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="payment">
+    <div class="payment-container">
+        <h1>Make Your Payment</h1>
+        <p><strong>Name:</strong> <span id="displayName"></span></p>
+        <p><strong>Email:</strong> <span id="displayEmail"></span></p>
+        <p><strong>Bottles:</strong> <span id="displayBottles"></span></p>
+        <p><strong>Locations:</strong> <span id="displayLocations"></span></p>
+        <p><strong>Total Amount:</strong> ₹<span id="displayTotal"></span></p>
+
+        <img src="scanner-ad.png" alt="PhonePe QR Code" class="qr-image">
+    </div>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        document.getElementById('displayName').textContent = params.get('name');
+        document.getElementById('displayEmail').textContent = params.get('email');
+        document.getElementById('displayBottles').textContent = params.get('bottles');
+        document.getElementById('displayLocations').textContent = params.get('locations');
+        document.getElementById('displayTotal').textContent = params.get('total');
+    </script>
+</body>
+</html>
